@@ -13,7 +13,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=FF6B35&center=true&vCenter=true&width=650&lines=AI%2FML+Engineer+in+the+making;Exploring+Multimodal+AI;Building+AI+systems+for+the+real+world;Founder+%40+Restrct" />
 
-**Final-year AI undergraduate · Amity University**
+**Final-year AI undergraduate **
 
 Building reliable AI systems that interact with the real world.
 
